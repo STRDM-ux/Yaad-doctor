@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-12-20",
  "count": 315,
  "listings": [
   {
@@ -26,7 +26,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375258009",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -332,7 +332,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2879061766",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -400,7 +400,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/892956244",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -433,7 +433,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373937101",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -468,7 +468,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/260539581",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -499,7 +499,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3783543231",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -520,8 +520,8 @@
    "email": null,
    "website": null,
    "address": null,
-   "lat": 18.034889,
-   "lon": -76.7965,
+   "lat": 18.034635,
+   "lon": -76.796281,
    "approx": false,
    "hours": null,
    "emergency": false,
@@ -530,7 +530,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3787759262",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -561,7 +561,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371443854",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -592,7 +592,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371544695",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -623,7 +623,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375563238",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -654,7 +654,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2681104251",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -685,7 +685,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3832145870",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -716,7 +716,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3769757213",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -747,7 +747,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2681065725",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -778,7 +778,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374576276",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -809,7 +809,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2711514868",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -840,7 +840,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4337171897",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -871,7 +871,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11935829024",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -902,7 +902,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375992664",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -933,7 +933,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/6312185410",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -964,7 +964,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11930640592",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -995,7 +995,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2681065722",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -1026,7 +1026,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4636333195",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -1057,7 +1057,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/5158019860",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -1088,7 +1088,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3774334191",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -1119,7 +1119,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374585117",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -1150,7 +1150,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3759306696",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -1181,7 +1181,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371543552",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -1212,7 +1212,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/1286382783",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -1296,7 +1296,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13326174101",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -1341,7 +1341,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/838009736",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -1376,7 +1376,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/12539931952",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -1425,7 +1425,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/353080113",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -1462,7 +1462,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374514947",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -1562,7 +1562,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374516574",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -1595,7 +1595,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/5777817153",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -1635,7 +1635,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4715648118",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -1686,7 +1686,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3780155320",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -1719,7 +1719,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3778338238",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -1752,7 +1752,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/6394147785",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -1785,7 +1785,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4201512589",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -1866,7 +1866,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375446310",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -1899,7 +1899,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3769090109",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -1932,7 +1932,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4630893462",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -1969,7 +1969,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372876068",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2059,7 +2059,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374956734",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2098,7 +2098,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13326155119",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2148,7 +2148,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/9163278972",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -2182,7 +2182,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375123482",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2213,7 +2213,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13703767516",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2246,7 +2246,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2576174707",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2284,7 +2284,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/325781633",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2335,7 +2335,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374475179",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -2371,7 +2371,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/250710022",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2416,7 +2416,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/5091682334",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -2449,7 +2449,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373529057",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -2482,7 +2482,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4691161073",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2515,7 +2515,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3787792955",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2548,7 +2548,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/840888295",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -2582,7 +2582,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373431055",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2633,7 +2633,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373468392",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -2666,7 +2666,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375151271",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2699,7 +2699,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3763102181",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -2732,7 +2732,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2904626244",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -2765,7 +2765,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4233670899",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -2802,7 +2802,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2658010771",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -2853,7 +2853,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4823940670",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -2886,7 +2886,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373533055",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -2919,7 +2919,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3776984639",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -2954,7 +2954,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4775937981",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -3004,7 +3004,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372852185",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3037,7 +3037,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/5778032068",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3070,7 +3070,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4582193723",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3157,7 +3157,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375136078",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3190,7 +3190,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777357283",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3223,7 +3223,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3776984641",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3256,7 +3256,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3768978579",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3295,7 +3295,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374593273",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -3343,7 +3343,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13326165910",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -3381,7 +3381,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7700417585",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3414,7 +3414,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/461643085",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3452,7 +3452,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/973449690",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     },
     {
      "name": "UK Foreign, Commonwealth & Development Office list of medical facilities in Jamaica (OGL v3.0)",
@@ -3503,7 +3503,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374580333",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3536,7 +3536,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4582212840",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3567,7 +3567,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374514952",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -3598,7 +3598,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777121506",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3629,7 +3629,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/353901490",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3660,7 +3660,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374516573",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -3691,7 +3691,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375149725",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3722,7 +3722,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370587964",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -3753,7 +3753,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370655688",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Mary",
@@ -3784,7 +3784,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4486136090",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -3815,7 +3815,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374989762",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -3846,7 +3846,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371547276",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -3877,7 +3877,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374181032",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -3908,7 +3908,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373232611",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Hanover",
@@ -3939,7 +3939,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371391276",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -3970,7 +3970,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375435874",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4001,7 +4001,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374122448",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4032,7 +4032,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371544702",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4063,7 +4063,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777162942",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4094,7 +4094,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/6216257285",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4125,7 +4125,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2688149119",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -4156,7 +4156,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/247298062",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4187,7 +4187,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3759241428",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -4218,7 +4218,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/307773576",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4249,7 +4249,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371794538",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4280,7 +4280,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371392515",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4311,7 +4311,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371392513",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4342,7 +4342,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371444664",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4373,7 +4373,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7080127968",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4404,7 +4404,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375109069",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4435,7 +4435,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2641521380",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -4466,7 +4466,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374027542",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4497,7 +4497,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3786393970",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4528,7 +4528,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472964",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -4559,7 +4559,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777253340",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4590,7 +4590,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3778638877",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4621,7 +4621,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3785307171",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -4652,7 +4652,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3788018952",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4683,7 +4683,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/1917689355",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4714,7 +4714,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3764110822",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -4745,7 +4745,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3785307170",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -4776,7 +4776,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2883935897",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -4807,7 +4807,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4284176694",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -4838,7 +4838,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372654990",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4869,7 +4869,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371794543",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -4900,7 +4900,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4654253990",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -4931,7 +4931,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/368293415",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Trelawny",
@@ -4962,7 +4962,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3721456693",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Trelawny",
@@ -4993,7 +4993,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375126176",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -5024,7 +5024,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374576275",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -5055,7 +5055,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372850250",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5086,7 +5086,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375000510",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -5117,7 +5117,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3764461474",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5148,7 +5148,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13326141089",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Trelawny",
@@ -5179,7 +5179,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/1453090989",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Trelawny",
@@ -5210,7 +5210,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373279998",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Hanover",
@@ -5231,8 +5231,8 @@
    "email": null,
    "website": null,
    "address": null,
-   "lat": 17.959902,
-   "lon": -76.901116,
+   "lat": 17.959985,
+   "lon": -76.901002,
    "approx": false,
    "hours": null,
    "emergency": false,
@@ -5241,7 +5241,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/1204549759",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5272,7 +5272,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/905891267",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -5303,7 +5303,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3769752264",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -5334,7 +5334,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4142137515",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -5365,7 +5365,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2688149109",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -5396,7 +5396,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7447058269",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5427,7 +5427,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/369126214",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -5458,7 +5458,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/475914049",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -5489,7 +5489,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13071284145",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -5520,7 +5520,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11931349350",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5551,7 +5551,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7447058271",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5582,7 +5582,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370103076",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -5613,7 +5613,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372367039",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -5646,7 +5646,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/9698157244",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5677,7 +5677,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372706254",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5708,7 +5708,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373356821",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -5739,7 +5739,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/243109700",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5770,7 +5770,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777470180",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5801,7 +5801,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/369279236",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -5822,8 +5822,8 @@
    "email": null,
    "website": null,
    "address": "West Henderson Boulevard",
-   "lat": 17.94011,
-   "lon": -76.90739,
+   "lat": 17.940095,
+   "lon": -76.907399,
    "approx": false,
    "hours": null,
    "emergency": false,
@@ -5832,7 +5832,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/848741537",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5863,7 +5863,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/330862725",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Hanover",
@@ -5894,7 +5894,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374468828",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5925,7 +5925,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/243008393",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -5956,7 +5956,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3764510507",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -5987,7 +5987,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11930640593",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6018,7 +6018,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374153121",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -6049,7 +6049,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4857782821",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -6080,7 +6080,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3778621074",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -6111,7 +6111,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3778621069",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -6142,7 +6142,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371547036",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -6173,7 +6173,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/6564850257",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -6204,7 +6204,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3779801268",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6235,7 +6235,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/442000523",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6267,7 +6267,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/12016411286",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -6298,7 +6298,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11931463828",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -6329,7 +6329,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11929535821",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -6360,7 +6360,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/937285855",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -6391,7 +6391,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374971512",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6422,7 +6422,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371487430",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6453,7 +6453,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371816203",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -6484,7 +6484,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371816206",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -6515,7 +6515,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372706258",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -6546,7 +6546,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/358532698",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -6577,7 +6577,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/221609290",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -6608,7 +6608,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372856781",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -6639,7 +6639,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2745664802",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -6670,7 +6670,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/13071300940",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6701,7 +6701,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372220274",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -6732,7 +6732,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7833045205",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6763,7 +6763,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375406972",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6794,7 +6794,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2745664805",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -6825,7 +6825,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3789572929",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -6856,7 +6856,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3783426643",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6887,7 +6887,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2641583981",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -6918,7 +6918,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374311916",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -6949,7 +6949,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375421025",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -6980,7 +6980,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/5514851728",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7011,7 +7011,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/574578716",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7042,7 +7042,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/relation/5493872",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7073,7 +7073,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372372305",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7104,7 +7104,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/1888911780",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7135,7 +7135,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375403079",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7166,7 +7166,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375408355",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7197,7 +7197,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373914152",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7228,7 +7228,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/439123958",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7259,7 +7259,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373449853",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Clarendon",
@@ -7290,7 +7290,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371545118",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -7321,7 +7321,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777470194",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -7352,7 +7352,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375248140",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -7383,7 +7383,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4233681796",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -7415,7 +7415,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372367038",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7446,7 +7446,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2649189228",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7477,7 +7477,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11931463854",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -7508,7 +7508,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371812558",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7539,7 +7539,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3788234394",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7570,7 +7570,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3779624144",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -7601,7 +7601,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/1338117940",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -7632,7 +7632,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3664727731",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7663,7 +7663,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375423699",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7694,7 +7694,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3786799383",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7725,7 +7725,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370655367",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Mary",
@@ -7756,7 +7756,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374989176",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7787,7 +7787,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370584644",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -7818,7 +7818,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372849793",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -7849,7 +7849,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375289093",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7880,7 +7880,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370784643",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Mary",
@@ -7911,7 +7911,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374982887",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -7942,7 +7942,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372859454",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -7973,7 +7973,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3783951144",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8004,7 +8004,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/370101860",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -8035,7 +8035,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3762929241",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -8066,7 +8066,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3596918340",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -8097,7 +8097,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3162368771",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -8128,7 +8128,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372212305",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -8159,7 +8159,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3292562651",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -8190,7 +8190,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374359290",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8221,7 +8221,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472967",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8252,7 +8252,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/223086661",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8283,7 +8283,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4399419390",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -8314,7 +8314,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374461381",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8346,7 +8346,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372870155",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8377,7 +8377,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374348036",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8408,7 +8408,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374335233",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8439,7 +8439,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4691505849",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -8470,7 +8470,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3763134005",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -8501,7 +8501,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11929535823",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -8532,7 +8532,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375152673",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -8563,7 +8563,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2745664806",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -8594,7 +8594,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3778338232",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8625,7 +8625,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472105",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8656,7 +8656,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375583426",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -8687,7 +8687,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/221364016",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Hanover",
@@ -8718,7 +8718,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472960",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8749,7 +8749,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374492933",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8780,7 +8780,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374442479",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8811,7 +8811,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472097",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -8842,7 +8842,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374190503",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8873,7 +8873,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375151272",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -8904,7 +8904,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374134882",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8935,7 +8935,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372852186",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -8966,7 +8966,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/841980171",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -8997,7 +8997,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/relation/16799583",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Ann",
@@ -9028,7 +9028,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374517166",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -9059,7 +9059,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371533182",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9090,7 +9090,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372846629",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9121,7 +9121,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/1186013755",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -9152,7 +9152,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/372115759",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -9183,7 +9183,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3764180937",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -9214,7 +9214,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/7446966543",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9245,7 +9245,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/361096039",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -9276,7 +9276,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/2883887889",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -9307,7 +9307,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375423698",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9338,7 +9338,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3787736975",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9369,7 +9369,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374042764",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -9400,7 +9400,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/1287257740",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -9431,7 +9431,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375455375",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9462,7 +9462,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374579362",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -9493,7 +9493,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11929535826",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -9524,7 +9524,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/12038975910",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Portland",
@@ -9555,7 +9555,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3750527706",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9586,7 +9586,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/820857343",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9617,7 +9617,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374580280",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9648,7 +9648,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/9821366419",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Mary",
@@ -9679,7 +9679,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/374472966",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Westmoreland",
@@ -9710,7 +9710,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375239621",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -9741,7 +9741,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3757611369",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Elizabeth",
@@ -9772,7 +9772,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3777253338",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -9803,7 +9803,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4129641495",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Thomas",
@@ -9834,7 +9834,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/relation/11871648",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9865,7 +9865,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371543551",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9896,7 +9896,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/11930762788",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -9927,7 +9927,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371544323",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9958,7 +9958,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/371793800",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. James",
@@ -9989,7 +9989,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/6489529485",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -10020,7 +10020,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3786354023",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -10051,7 +10051,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3775290757",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -10082,7 +10082,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375389202",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -10113,7 +10113,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/3766354392",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Manchester",
@@ -10144,7 +10144,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/165433150",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -10175,7 +10175,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/375125545",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "Kingston",
@@ -10206,7 +10206,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/way/373996625",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Andrew",
@@ -10237,7 +10237,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/4278347390",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
@@ -10258,8 +10258,8 @@
    "email": null,
    "website": null,
    "address": "Walkway 33",
-   "lat": 17.94684,
-   "lon": -76.899432,
+   "lat": 17.946824,
+   "lon": -76.89942,
    "approx": false,
    "hours": null,
    "emergency": false,
@@ -10268,7 +10268,7 @@
     {
      "name": "OpenStreetMap contributors (ODbL)",
      "url": "https://www.openstreetmap.org/node/10265551914",
-     "date": "2026-11-20"
+     "date": "2026-12-20"
     }
    ],
    "parish": "St. Catherine",
